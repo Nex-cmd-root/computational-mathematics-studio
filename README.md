@@ -21,6 +21,8 @@ python -m streamlit run app.py
 
 Open the local URL shown in the terminal (normally `http://localhost:8501`).
 
-## Repository setup
+## Repository contents
 
-This repository was initialized with a README and a public visibility setting. `app.py` still needs to be uploaded before the application can run.
+- `app.py` - Streamlit application
+- `Run_app.bat` - Windows launcher
+- `requirements.txt` - Python dependencies
